@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS unpacker
+FROM alpine:3.25 AS unpacker
 
 ARG frontendversion
 
